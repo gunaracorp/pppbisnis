@@ -1,350 +1,503 @@
-
 <div align="center">
 
-# JE-P3 · PPP BISNIS
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:082B4A,55:145A8D,100:147F79&height=225&section=header&text=JE-P3%20%7C%20PPP%20BISNIS&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Zonasi%20Komoditas%20%E2%80%A2%20Jaringan%20Usaha%20%E2%80%A2%20Ekspor%20Desa&descAlignY=61&descSize=16" width="100%" alt="Spanduk visual JE-P3 dengan warna biru dan hijau" />
 
-### Village-to-Global Business & Export Network
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=19&duration=2800&pause=900&color=1CA58E&center=true&vCenter=true&width=900&lines=Setiap+desa+memiliki+potensi+ekonomi+yang+berbeda.;Satu+desa+bisa+memiliki+banyak+komoditas+unggulan.;Satu+komoditas+bisa+dikonsolidasikan+dari+banyak+desa.;Dari+data+pasokan+menuju+buyer+dan+pasar+dunia." alt="Animasi teks konsep JE-P3" />
 
-**Dari potensi desa menjadi pasokan terpercaya. Dari produk lokal menuju pasar dunia.**
+<p>
+  <a href="https://pppbisnis.com"><img src="https://img.shields.io/badge/PORTAL-pppbisnis.com-145A8D?style=for-the-badge" alt="Portal PPP Bisnis" /></a>
+  <a href="https://github.com/gunaracorp/pppbisnis"><img src="https://img.shields.io/badge/REPOSITORY-JE--P3-173B58?style=for-the-badge&logo=github" alt="Repository JE-P3" /></a>
+  <a href="https://pppdigital.id"><img src="https://img.shields.io/badge/CONNECTED-PPP%20Digital-0B6B53?style=for-the-badge" alt="PPP Digital" /></a>
+</p>
 
-[![Platform](https://img.shields.io/badge/Platform-JE--P3%20%7C%20PPP%20Bisnis-145A8D?style=for-the-badge)](https://github.com/gunaracorp/pppbisnis)
-[![Focus](https://img.shields.io/badge/Focus-Export%20Opportunity%20Zoning-14866D?style=for-the-badge)](#03-export-opportunity-zoning)
-[![Model](https://img.shields.io/badge/Model-Open%20Business%20Ecosystem-805AD5?style=for-the-badge)](#02-open-business-principle)
+**Dari Desa untuk Dunia.**
 
-**Repository:** [gunaracorp/pppbisnis](https://github.com/gunaracorp/pppbisnis)  
-**Public gateway:** [pppbisnis.com](https://pppbisnis.com) · **Political membership platform:** [pppdigital.id](https://pppdigital.id)
+*Petakan potensi. Buktikan pasokan. Temukan pasar. Kirim dengan amanah.*
 
 </div>
 
 ---
 
-> **JE-P3 — Jaringan Ekosistem Pengusaha Persatuan Pembangunan** is an open business network connecting village producers, farmers, cooperatives, processors, merchants, exporters, logistics providers and international buyers. Its distinctive engine is **Export Opportunity Zoning**: evidence-based mapping of what each village or region can reliably produce, aggregate, process and sell—domestically or internationally.
+## Selamat datang di JE-P3
 
-## 01 · The big idea
+**JE-P3 — Jaringan Ekosistem Pengusaha Persatuan Pembangunan** adalah jaringan bisnis terbuka yang menghubungkan produsen desa, petani, koperasi, pengolah, pengusaha, eksportir, penyedia logistik, dan pembeli dalam negeri maupun internasional.
 
-**Not every village should sell the same product. Not every region should follow the same export strategy.**
+Keunggulan utama JE-P3 adalah **Export Opportunity Zoning (EOZ)**: metode untuk memetakan peluang usaha dan ekspor berdasarkan potensi nyata setiap wilayah, komoditas, musim, mutu, permintaan buyer, kesiapan regulasi, logistik, serta perhitungan ekonominya.
 
-JE-P3 starts by discovering each area's actual economic strengths. It then connects supply from multiple villages to the right buyers, processing capabilities, certifications and logistics routes.
+JE-P3 tidak berangkat dari asumsi bahwa semua desa harus menghasilkan produk yang sama. Justru sebaliknya:
 
-The core model has two directions:
+> **Satu desa dapat mempunyai banyak komoditas unggulan. Satu komoditas dapat dihimpun dari banyak desa. Setiap peluang harus dibuktikan oleh data dan transaksi nyata.**
 
-- **One village → many commodities:** a village may have several viable products, different harvest calendars and different readiness levels.
-- **One commodity → many villages:** export-grade volume can be aggregated from multiple villages when quality, traceability, timing and logistics are compatible.
+## Daftar isi
 
-A zone is not a permanent label or an electoral boundary. It is a versioned commercial hypothesis supported by evidence and validated by transactions.
+- [01. Visi dan prinsip](#01-visi-dan-prinsip)
+- [02. Export Opportunity Zoning](#02-export-opportunity-zoning)
+- [03. Mesin penilaian peluang](#03-mesin-penilaian-peluang)
+- [04. Alur operasional hulu–hilir](#04-alur-operasional-hulu--hilir)
+- [05. Modul platform](#05-modul-platform)
+- [06. Contoh implementasi](#06-contoh-implementasi)
+- [07. Marketplace dan perdagangan B2B](#07-marketplace-dan-perdagangan-b2b)
+- [08. Ekspor dan kepatuhan](#08-ekspor-dan-kepatuhan)
+- [09. Model bisnis dan manfaat](#09-model-bisnis-dan-manfaat)
+- [10. Integrasi PPP Digital](#10-integrasi-ppp-digital)
+- [11. Arsitektur teknologi](#11-arsitektur-teknologi)
+- [12. Tata kelola, keamanan, dan keberlanjutan](#12-tata-kelola-keamanan-dan-keberlanjutan)
+- [13. Roadmap implementasi](#13-roadmap-implementasi)
+- [14. Indikator keberhasilan](#14-indikator-keberhasilan)
+- [15. Dokumentasi proyek](#15-dokumentasi-proyek)
 
-## 02 · Open business principle
+<a id="01-visi-dan-prinsip"></a>
+## 01. Visi dan prinsip
 
-JE-P3 is a commercial ecosystem. Eligible businesses may participate whether their owners are PPP members or non-members.
+### Visi
 
-A person who is also a party member, official or legislative candidate may participate as an ordinary entrepreneur under the same published commercial criteria as everyone else. However:
+Membangun jaringan perdagangan yang membuat potensi ekonomi lokal lebih mudah ditemukan, diverifikasi, ditingkatkan kualitasnya, dan dihubungkan dengan permintaan pasar yang tepat.
 
-- Buyer access, supplier ranking, pricing, commissions and contracts are based on commercial evidence and service quality—not political status.
-- No commission or income may be paid for recruiting voters, securing votes, political support or campaign activity.
-- Commercial funds, party funds and campaign funds remain separate, with independent accounting and approval.
-- Party membership data is not a default marketing, merchant-scoring or buyer-acquisition dataset.
-- Public outreach and business development must be transparently separated in people, systems, budgets and reporting.
+### Misi
 
-**JE-P3 creates economic value through real products, services and completed transactions—not through political inducements.**
+1. Mengidentifikasi potensi komoditas desa dan daerah berbasis bukti.
+2. Menghubungkan produsen dan koperasi dengan pembeli yang memenuhi kualifikasi.
+3. Meningkatkan kualitas, pengolahan, pengemasan, dan ketertelusuran.
+4. Mengagregasi pasokan lintas desa tanpa menghilangkan asal-usul lot.
+5. Mempermudah pengelolaan transaksi, logistik, dokumen, dan penyelesaian pembayaran.
+6. Mengukur peningkatan nilai bersih yang diterima produsen.
 
-## 03 · Export Opportunity Zoning
+### Prinsip bisnis terbuka
 
-### The zone intelligence engine
+JE-P3 terbuka bagi pelaku usaha PPP maupun non-PPP yang memenuhi kriteria komersial yang sama.
 
-Every village–commodity pair receives its own profile and evidence record. A village can appear in multiple commodity zones; a commodity zone may aggregate compatible supply from multiple villages.
+Status keanggotaan, jabatan, pencalonan, kegiatan kampanye, atau dukungan politik tidak boleh menentukan harga, urutan buyer, ranking pemasok, komisi, pembiayaan, kontrak, maupun prioritas transaksi.
 
-**Illustrative initial scoring model (weights must be calibrated against pilot evidence):**
+**Aktivitas politik dan aktivitas bisnis dapat berjalan berdampingan, tetapi bukan sistem barter.** Tidak boleh ada komisi karena merekrut pemilih, memperoleh suara, atau memberikan dukungan politik. Dana usaha, dana partai, dan dana kampanye harus terpisah.
 
-| Dimension | Initial weight | Evidence examples |
+<a id="02-export-opportunity-zoning"></a>
+## 02. Export Opportunity Zoning
+
+### Apa itu EOZ?
+
+EOZ adalah sistem penilaian peluang berdasarkan kombinasi:
+
+**Wilayah × Komoditas × Bentuk Produk/Mutu × Negara Tujuan × Periode Musim.**
+
+Dengan model ini, satu desa dapat memiliki profil kopi, kakao, madu, rempah, hasil perikanan, atau produk olahan yang berbeda. Komoditas yang sama dapat dihimpun dari beberapa desa jika standar mutu, musim panen, ketertelusuran, kapasitas, dan jadwal pengiriman kompatibel.
+
+### Peta logika EOZ
+
+```mermaid
+flowchart TB
+    A["Data wilayah dan desa"] --> B["Profil produsen dan koperasi"]
+    B --> C["Profil komoditas dan musim"]
+    C --> D["Validasi volume, mutu, dan bukti"]
+    D --> E["Analisis permintaan buyer"]
+    E --> F["Kesiapan regulasi dan logistik"]
+    F --> G["Skor peluang dan tingkat kepercayaan data"]
+    G --> H{"Layak diuji secara komersial?"}
+    H -->|"Belum"| I["Perbaikan data, mutu, atau pasar domestik"]
+    H -->|"Ya"| J["Pilot pasokan dan sampel"]
+    J --> K["RFQ, negosiasi, dan kontrak"]
+    K --> L["Ekspor atau perdagangan domestik"]
+    L --> M["Hasil transaksi dan pendapatan bersih produsen"]
+    M --> G
+```
+
+### Hasil yang wajib ditampilkan
+
+- Peta potensi komoditas per desa/daerah.
+- Kalender musim dan ketersediaan pasokan.
+- Estimasi serta volume terverifikasi.
+- Tingkat mutu dan kesiapan pengolahan.
+- Kebutuhan buyer dan target pasar.
+- Kesenjangan sertifikasi serta infrastruktur.
+- Estimasi biaya sampai tujuan.
+- Skor peluang dan bukti pendukung.
+- Rekomendasi: riset lanjut, perbaikan, pasar domestik, pilot, siap transaksi, atau ditahan.
+
+**Zona bukan janji ekspor.** Zona adalah hipotesis komersial yang memiliki bukti, tanggal penilaian, penanggung jawab, dan riwayat perubahan.
+
+<a id="03-mesin-penilaian-peluang"></a>
+## 03. Mesin penilaian peluang
+
+Model awal berikut adalah hipotesis pembobotan yang harus dikalibrasi dengan data pilot.
+
+| Dimensi | Bobot awal | Hal yang diperiksa |
 |---|---:|---|
-| Supply capacity & consistency | 20% | Producer count, area, historical volume, harvest calendar, repeatability |
-| Verified buyer demand | 20% | RFQ, buyer specification, sample request, indicative/confirmed demand |
-| Quality & traceability | 15% | Grade, test result, post-harvest handling, lot records, origin evidence |
-| Regulatory & certification readiness | 15% | HS classification review, permits, quarantine, product/market requirements |
-| Logistics & infrastructure | 15% | Farm-gate pickup, road, storage, processing, port and lead time |
-| Unit economics | 10% | Farm-gate price, processing, packaging, inland freight, export and finance costs |
-| Sustainability & risk | 5% | Seasonality, climate exposure, labor, land-use and supply risks |
+| Kapasitas dan konsistensi pasokan | 20% | Jumlah produsen, luas produktif, volume, musim, keberlanjutan |
+| Permintaan buyer | 20% | RFQ, spesifikasi, MOQ, sampel, frekuensi pembelian |
+| Mutu dan ketertelusuran | 15% | Grade, hasil inspeksi/lab, proses pascapanen, identitas lot |
+| Kesiapan regulasi | 15% | HS code, izin, karantina, ketentuan negara tujuan |
+| Logistik dan infrastruktur | 15% | Akses angkut, gudang, pengolahan, pelabuhan, waktu pengiriman |
+| Ekonomi per unit | 10% | Harga produsen, agregasi, kemasan, angkutan, biaya ekspor |
+| Keberlanjutan dan risiko | 5% | Musim, iklim, tenaga kerja, penggunaan lahan, konsentrasi risiko |
 
-**Zone score = sum of each dimension score multiplied by its approved weight.** Each dimension uses a documented 0–100 rubric, evidence source and freshness date.
+### Dua skor, bukan satu angka menyesatkan
 
-The application must display two separate outputs:
+1. **Skor peluang:** seberapa menarik kesempatan berdasarkan rubrik saat ini.
+2. **Tingkat kepercayaan bukti:** seberapa lengkap, mutakhir, dan terverifikasi data yang digunakan.
 
-1. **Opportunity score:** how attractive the opportunity appears based on the current model.
-2. **Evidence confidence:** how complete, current and independently verified the underlying data is.
+Contoh status bukti:
 
-A high opportunity score with weak evidence is a research lead—not an export promise.
+- E0 — Belum ada bukti.
+- E1 — Pernyataan mandiri.
+- E2 — Didukung dokumen.
+- E3 — Diperiksa lapangan atau sampel.
+- E4 — Diverifikasi independen atau terbukti melalui transaksi.
 
-### Zone lifecycle
+Peluang tinggi dengan bukti rendah berarti perlu riset lebih lanjut, bukan klaim siap ekspor.
 
-Unassessed → Data collection → Evidence validation → Opportunity scored → Pilot sourcing → Buyer/sample validation → Export-ready / Domestic-first / Hold → Periodic reassessment
+<a id="04-alur-operasional-hulu--hilir"></a>
+## 04. Alur operasional hulu–hilir
 
-A zone can be downgraded or suspended when harvest volume, quality, buyer demand, economics, permits or logistics no longer support the opportunity.
-
-## 04 · From village data to export revenue
-
-    Village & Producer Discovery
-              │
-              ▼
-    Commodity and Season Profile
-              │
-              ▼
-       Evidence Validation
-              │
-              ▼
-      Export Opportunity Zoning
-              │
-              ▼
-      Commercially viable?
-         /          \
-       No            Yes
-       │              │
-       ▼              ▼
-    Improve       Aggregate Compatible Supply
-    Data /               │
-    Domestic              ▼
-    Market /       Grade, Test, Process & Pack
-    Hold                  │
-                          ▼
-                Buyer RFQ, Samples & Negotiation
-                          │
-                          ▼
-                 PO / Contract & Payment Terms
-                          │
-                          ▼
-                Export Readiness & Documents
-                          │
-                          ▼
-                Consolidation, Customs & Shipment
-                          │
-                          ▼
-                 Buyer Acceptance & Settlement
-                          │
-                          ▼
-                Producer Proceeds & Impact
-                          │
-                          ▼
-                Update Zone Evidence and Score
-
-This closed loop is the core operating system: real transactions improve the quality of future zone decisions.
-
-## 05 · End-to-end operating model
-
-| Stage | JE-P3 capability | Proof of completion |
+| Tahap | Pekerjaan | Bukti hasil |
 |---|---|---|
-| Discover | Village, producer, cooperative and commodity profiling | Identified and consented source records |
-| Validate | Production evidence, season, grade, capacity and price | Verified field record and confidence level |
-| Zone | Opportunity scoring and gap analysis | Approved zone profile and version |
-| Prepare | Training, post-harvest, processing, packaging and certification plan | Readiness checklist and quality evidence |
-| Aggregate | Producer lots, inventory, batch and traceability | Reconciled available quantity |
-| Match | Buyer directory, RFQ, offer and sample workflow | Qualified buyer requirement |
-| Contract | Negotiation, PO, contract, Incoterms and payment terms | Authorized commercial agreement |
-| Export | Product/market checklist, documents, customs and shipment | Shipment file and milestone evidence |
-| Settle | Buyer acceptance, claims, reconciliation and producer payment | Reconciled settlement statement |
-| Learn | Net producer proceeds, rejection and delivery performance | Updated operational metrics |
+| 1. Penemuan potensi | Survei desa, produsen, koperasi dan aset ekonomi | Profil awal wilayah |
+| 2. Pendataan | Komoditas, musim, volume, mutu dan harga | Profil komoditas |
+| 3. Verifikasi | Pemeriksaan dokumen, sampel dan lapangan | Bukti terverifikasi |
+| 4. Zonasi | Skor peluang dan kesenjangan kesiapan | Profil zona |
+| 5. Pembinaan | Pascapanen, grading, pengolahan, kemasan | Peningkatan kesiapan |
+| 6. Agregasi | Pengumpulan lot kompatibel lintas produsen/desa | Volume dan asal-usul lot |
+| 7. Pencarian buyer | Kebutuhan, spesifikasi, MOQ, jadwal dan negara tujuan | RFQ yang terverifikasi |
+| 8. Sampel dan negosiasi | Sampel, pengujian, penawaran, harga dan syarat | Kesepakatan komersial |
+| 9. Kontrak | PO, kontrak, Incoterms, pembayaran dan klaim | Dokumen kontrak |
+| 10. Ekspor | Kepatuhan, karantina, kepabeanan dan pengiriman | Bukti pengiriman |
+| 11. Settlement | Penerimaan buyer, rekonsiliasi dan pembayaran produsen | Laporan penyelesaian |
+| 12. Evaluasi | Pendapatan bersih, mutu, pengiriman dan pembelian ulang | Data perbaikan zona |
 
-## 06 · Platform modules
+### Gerbang keputusan
+
+Jika pasokan belum terbukti, jangan menjanjikan volume. Jika sampel belum memenuhi spesifikasi, jangan menandai produk siap ekspor. Jika biaya sampai tujuan membuat produsen merugi, negosiasikan ulang atau jangan lanjutkan transaksi.
+
+<a id="05-modul-platform"></a>
+## 05. Modul platform
 
 ### A. Village & Supply Intelligence
-Geographic profiles, producer groups, commodity taxonomy, harvest calendar, production capacity, quality, farm-gate pricing and evidence provenance.
 
-### B. Export Opportunity Zoning
-Village–commodity scoring, map layers, data-confidence display, readiness gaps, multi-village aggregation and zone version history.
+- Referensi provinsi, kabupaten, kecamatan, dan desa.
+- Profil produsen, kelompok tani, koperasi, dan pengolah.
+- Taksonomi komoditas dan satuan pengukuran.
+- Kalender panen dan kapasitas produksi.
+- Data stok tersedia yang dibedakan dari total produksi.
+- Foto, dokumen, bukti lapangan dan status verifikasi.
 
-### C. Marketplace & B2B Trade Desk
-Product listings, RFQ, buyer qualification, quotations, sample requests, negotiation records, purchase orders and contract register.
+### B. Export Opportunity Zoning Engine
+
+- Pemetaan multi-komoditas per desa.
+- Penggabungan komoditas lintas desa.
+- Skor peluang dan kepercayaan bukti.
+- Kesenjangan mutu, sertifikasi, logistik dan biaya.
+- Riwayat versi penilaian dan pemeriksa.
+- Peta interaktif yang hanya menampilkan data sesuai hak akses.
+
+### C. Marketplace dan B2B Trade Desk
+
+- Profil produk dan pemasok.
+- Katalog spesifikasi.
+- Pencarian buyer.
+- Request for Quotation (RFQ).
+- Penawaran, negosiasi, dan sampel.
+- Purchase Order dan kontrak.
+- Klaim, sengketa dan penilaian layanan.
 
 ### D. Producer & Cooperative Operations
-Producer onboarding, lot registration, inventory, aggregation, weighing, grading, processing and transparent settlement.
 
-### E. Quality, Compliance & Traceability
-Specification management, inspection, laboratory/test evidence, certification records, lot genealogy and market-specific checklists.
+- Registrasi dan verifikasi produsen.
+- Inventori dan pencatatan lot.
+- Timbang, grading dan pengelompokan.
+- Agregasi stok.
+- Rantai asal-usul lot.
+- Rekap hak produsen dan settlement.
+
+### E. Quality, Certification & Traceability
+
+- Standar mutu menurut produk dan buyer.
+- Inspeksi dan hasil laboratorium.
+- Sertifikat dan masa berlaku.
+- Ketertelusuran proses dan lot.
+- Non-conformance serta tindakan korektif.
+- Riwayat mutu pemasok yang dapat dikoreksi.
 
 ### F. Logistics & Export Desk
-Pickup planning, consolidation, warehouse, freight quotation, export document checklist, customs milestones and shipment tracking.
+
+- Perencanaan pickup.
+- Gudang dan konsolidasi.
+- Permintaan penawaran freight.
+- Dokumen ekspor.
+- Karantina dan kepabeanan.
+- Milestone pengiriman.
+- Bukti serah terima dan klaim.
 
 ### G. JE-P3 Academy
-Practical tracks in business readiness, quality, post-harvest, digital operations, export documentation and buyer communication.
+
+- Literasi digital dan bisnis.
+- Manajemen koperasi.
+- Pascapanen dan standar mutu.
+- Pengolahan dan pengemasan.
+- Negosiasi dan kontrak.
+- Dokumentasi dan kepatuhan ekspor.
 
 ### H. Governance & Analytics
-Merchant/vendor governance, role-scoped dashboards, transaction audit, complaints, risk, producer-income measurement and operating KPIs.
 
-## 07 · Commercial qualification rules
+- Manajemen pemasok dan vendor.
+- Hak akses dan audit.
+- Monitoring transaksi.
+- Pengaduan dan penyelesaian sengketa.
+- Analitik agregat.
+- Pengukuran pendapatan bersih produsen.
 
-A product listing is not automatically export-ready. The system must distinguish:
+<a id="06-contoh-implementasi"></a>
+## 06. Contoh implementasi
 
-- **Profiled:** basic producer or supplier profile exists.
-- **Evidence-checked:** volume, season and quality evidence reviewed.
-- **Sample-ready:** specification and representative sample available.
-- **Buyer-validated:** a real buyer has reviewed the sample or requirement match.
-- **Contracted:** PO/contract and commercial terms are authorized.
-- **Export-ready:** product-specific and destination-specific controls are satisfied.
-- **Shipped:** shipment evidence and milestones recorded.
-- **Settled:** buyer acceptance and all payment allocations reconciled.
+### Ilustrasi: klaster kopi dari tiga desa
 
-Do not advertise guaranteed export, guaranteed buyer or guaranteed income unless the relevant enforceable commercial commitment exists.
+Contoh ini merupakan simulasi cara kerja sistem, bukan klaim atas desa, produsen, atau buyer nyata.
 
-## 08 · Product and market compliance
+1. Tiga desa memiliki produsen kopi dan jadwal panen berbeda.
+2. JE-P3 mendata volume, varietas, metode proses, mutu, dan bukti produksi masing-masing.
+3. Sampel lot diuji sesuai spesifikasi yang dituju.
+4. Lot dengan mutu berbeda dipisahkan; volume tidak boleh dicampur hanya untuk mengejar angka besar.
+5. EOZ menilai peluang kopi dan memperlihatkan bahwa bukti pasokan masih perlu diperkuat.
+6. Buyer menyampaikan spesifikasi melalui RFQ.
+7. Sampel dan penawaran dikirim untuk dinilai.
+8. Sistem menghitung harga produsen, pengolahan, pengemasan, angkutan, biaya ekspor, risiko, serta estimasi net proceeds.
+9. Setelah kontrak dan checklist kepatuhan disetujui, eksportir dan penyedia jasa berwenang menjalankan proses ekspor.
+10. Buyer menerima produk, pembayaran direkonsiliasi, dan hak produsen dibayarkan.
+11. Data pengiriman, klaim, mutu, dan pendapatan bersih memperbarui penilaian zona.
 
-Export requirements depend on the product, processing method, HS classification, origin, destination market, buyer specification and transaction structure. The platform must maintain a **versioned compliance checklist by product × HS code × destination × date**.
+Tujuannya bukan sekadar menampilkan pin kopi di peta. Tujuannya membuktikan bahwa klaster tersebut dapat memasok produk yang diterima buyer secara berulang dengan ekonomi yang adil.
 
-Typical workstreams may include:
+<a id="07-marketplace-dan-perdagangan-b2b"></a>
+## 07. Marketplace dan perdagangan B2B
 
-- Business identity and exporter eligibility.
-- HS classification and tariff review.
-- Product standards, food safety and testing where relevant.
-- Plant/animal quarantine and phytosanitary or veterinary requirements where applicable.
-- Certificate of origin and other origin evidence.
-- Destination-market labeling, packaging and language requirements.
-- Sustainability or due-diligence evidence requested by the buyer or destination.
-- Customs declaration, freight and insurance documents.
-- Contract, Incoterms, payment and dispute terms.
+### Siklus transaksi
 
-This repository is an operational product specification, not legal advice. Each actual export route must be checked with competent Indonesian authorities, licensed service providers and qualified legal/trade professionals.
+```mermaid
+sequenceDiagram
+    participant P as Produsen/Koperasi
+    participant J as JE-P3
+    participant B as Buyer
+    participant E as Eksportir/Logistik
+    P->>J: Profil pasokan dan bukti lot
+    B->>J: RFQ dan spesifikasi
+    J->>P: Permintaan penawaran dan kecocokan pasokan
+    P->>J: Penawaran dan informasi sampel
+    J->>B: Penawaran dan sampel
+    B->>J: Hasil evaluasi sampel
+    J->>E: Rencana pemenuhan dan dokumen
+    E->>B: Pengiriman sesuai kontrak
+    B->>J: Penerimaan atau klaim
+    J->>P: Rekonsiliasi dan laporan settlement
+```
 
-## 09 · Conceptual data model
+### Status komersial
 
-The core relationship is many-to-many:
+Profil → Bukti diperiksa → Sampel siap → Buyer memvalidasi → Dikontrak → Siap ekspor → Dikirim → Diterima → Diselesaikan.
 
-Village ↔ VillageCommodityProfile ↔ Commodity
+Listing tidak otomatis berarti produk siap ekspor. Setiap klaim harus sesuai bukti.
 
-| Entity | Key information |
+<a id="08-ekspor-dan-kepatuhan"></a>
+## 08. Ekspor dan kepatuhan
+
+Persyaratan ekspor berbeda menurut jenis produk, pengolahan, HS code, negara asal, negara tujuan, buyer, dan ketentuan saat transaksi.
+
+JE-P3 perlu memiliki **matriks kepatuhan berdasarkan produk × HS code × negara tujuan × tanggal berlaku**.
+
+Area pemeriksaan dapat meliputi:
+
+- Identitas usaha dan kelayakan eksportir.
+- Klasifikasi HS dan pembatasan perdagangan.
+- Standar produk, keamanan pangan dan pengujian.
+- Karantina tumbuhan/hewan/perikanan sesuai jenis produk.
+- Dokumen asal barang.
+- Label, kemasan dan persyaratan pasar tujuan.
+- Deklarasi kepabeanan.
+- Kontrak, Incoterms, asuransi dan ketentuan pembayaran.
+- Persyaratan keberlanjutan yang diminta buyer atau pasar tujuan.
+
+JE-P3 membantu menata data dan proses, bukan menggantikan otoritas bea cukai, karantina, laboratorium, atau lembaga sertifikasi.
+
+### Pembayaran
+
+Tahap awal tidak membangun dompet uang elektronik, jasa pinjaman, atau escrow sendiri. Gunakan mitra pembayaran/keuangan yang berizin dan telah melalui pemeriksaan hukum, operasional, dan keamanan.
+
+<a id="09-model-bisnis-dan-manfaat"></a>
+## 09. Model bisnis dan manfaat
+
+### Nilai bagi setiap pelaku
+
+| Pihak | Nilai yang ingin diciptakan |
 |---|---|
-| Village | Official region code, coordinates, administrative hierarchy, source date |
-| Producer | Consent, role, location scope, contact and verification status |
-| Cooperative | Legal identity, membership count, aggregation authority |
-| Commodity | Taxonomy, unit, grade and product characteristics |
-| Village commodity profile | Season, production, available volume, evidence and confidence |
-| Supply lot | Quantity, owner, harvest/production date, quality and location |
-| Buyer requirement | Destination, specification, MOQ, delivery window and payment terms |
-| Zone assessment | Rubric version, dimension scores, evidence and reviewer |
-| Trade case | RFQ, offers, samples, PO/contract, approvals and documents |
-| Shipment | Lots, packing, route, milestones, claims and delivery evidence |
-| Settlement | Gross value, deductions, fees, producer allocation and reconciliation |
+| Petani/produsen | Akses pasar, spesifikasi jelas, transparansi harga dan pembayaran |
+| Koperasi | Pengelolaan pasokan, anggota, mutu dan agregasi |
+| Pengolah | Pasokan input dan kebutuhan produksi yang lebih terencana |
+| Eksportir | Sumber pasokan yang lebih terverifikasi |
+| Buyer | Spesifikasi, sampel, volume dan pengiriman yang lebih dapat diprediksi |
+| Logistik | Perencanaan volume dan rute yang lebih baik |
+| Pemerintah/mitra pembangunan | Data agregat dan dampak yang dapat diverifikasi |
+| Pengusaha | Akses jaringan usaha dan rantai nilai yang terbuka |
 
-The technical data dictionary and required fields are maintained in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md).
+### Sumber pendapatan yang dapat diuji
 
-## 10 · Roles and commercial fairness
+- Biaya layanan transaksi yang transparan.
+- Layanan agregasi, mutu, dan pengolahan.
+- Koordinasi logistik.
+- Langganan alat kerja bisnis tingkat lanjut.
+- Pelatihan dan layanan profesional.
+- Analitik agregat yang sah dan tidak mengungkap data pribadi.
 
-Illustrative roles include producer, farmer group, cooperative operator, merchant, processor, exporter, buyer, quality inspector, field enumerator, zone analyst, export desk, logistics provider, finance operator, compliance reviewer and platform administrator.
+Biaya tidak boleh ditentukan sebelum biaya aktual, willingness-to-pay, kontrak, legalitas dan dampaknya terhadap harga bersih produsen diketahui.
 
-Access is scoped by organization, commercial relationship and operational need. A buyer should see only the information needed for a legitimate sourcing decision. A regional operator must not gain unrestricted access to personal, financial or political data.
+### Ukuran ekonomi yang benar
 
-Commercial ranking must use disclosed and reviewable criteria such as verified capacity, quality, delivery history, compliance, response time and buyer fit. Provide a correction and dispute mechanism.
+Ukur harga dan pendapatan bersih produsen setelah biaya yang relevan. GMV bukan pendapatan platform dan bukan pendapatan bersih produsen.
 
-## 11 · Success metrics
+<a id="10-integrasi-ppp-digital"></a>
+## 10. Integrasi PPP Digital
 
-**North Star:** improvement in verified net proceeds to participating producers, measured against a transparent baseline and adjusted for relevant costs and seasonality.
+Kedua platform memiliki hubungan strategis, tetapi bukan satu basis data.
 
-Supporting metrics:
+| PPP Digital | JE-P3 |
+|---|---|
+| Anggota, KTA, struktur partai | Produsen, koperasi, merchant |
+| Pendidikan organisasi dan kaderisasi | Akademi usaha dan ekspor |
+| Administrasi pencalonan | Buyer, RFQ, kontrak dan ekspor |
+| Keputusan organ berwenang | Keputusan bisnis berdasarkan kontrak |
 
-- Share of supply volume supported by current evidence.
-- Zone score confidence and reassessment freshness.
-- Producer net proceeds per unit versus baseline.
-- Buyer RFQ-to-sample and sample-to-order conversion.
-- Order fulfillment and on-time delivery.
-- Quality rejection and claim rates.
-- Share of contracted volume actually delivered.
-- Days from buyer payment to producer settlement.
-- Repeat buyer rate and repeat supplier rate.
-- Commercial contribution margin after direct operating costs.
+Akun JE-P3 dapat ditautkan secara opsional dengan akun PPP Digital jika pengguna menghendaki dan dasar pemrosesannya jelas. Pertukaran hanya menggunakan identitas minimum. Atribut politik tidak boleh digunakan untuk ranking, harga, buyer matching, komisi atau pembiayaan.
 
-Registered accounts, listings and map pins are activity metrics—not proof of economic impact.
+<a id="11-arsitektur-teknologi"></a>
+## 11. Arsitektur teknologi
 
-## 12 · Build sequence
+### Prinsip teknologi
 
-| Phase | Priority | Deliverable |
-|---|---:|---|
-| Foundation & audit | P0 | Repository audit, product boundary, data ownership and compliance discovery |
-| Supply intelligence | P0 | Region/commodity taxonomy, village profiles and producer evidence |
-| Zoning MVP | P0 | Scoring rubric, confidence, zone map and readiness gaps |
-| Trade desk | P1 | Buyer requirements, RFQ, offers, sample and contract register |
-| Export operations | P1 | Lot aggregation, grading, checklist, shipment milestones and settlement records |
-| Academy & analytics | P2 | Learning, operational scorecards and producer income measurement |
-| Scale | P2 | Integrations, multi-region operations, advanced forecasting and resilience |
+- Aplikasi responsif, mobile-first dan toleran terhadap koneksi lemah.
+- Model data relasional untuk transaksi inti.
+- API dengan autentikasi, scope, versioning dan audit.
+- Penyimpanan dokumen privat.
+- Pencatatan sumber dan tingkat verifikasi data.
+- Monolit modular untuk MVP; pemisahan layanan setelah kebutuhan terbukti.
+- AI sebagai alat bantu analisis, bukan otoritas sertifikasi atau keputusan hukum.
 
-**Build the evidence and supply foundation before building a large marketplace.** Begin with a small number of real village–commodity–buyer combinations.
+### Tahapan adopsi
 
-## 13 · Trust, security & commercial integrity
+| Tahap | Teknologi | Alasan |
+|---|---|---|
+| MVP | Web responsif, database, API, storage, peta dasar | Memvalidasi alur nyata |
+| Setelah pilot | Integrasi buyer, logistik, pembayaran mitra, data pasar | Mengurangi kerja manual |
+| Skala | Forecasting, analisis gambar, IoT, optimasi rute | Hanya jika ada manfaat terukur |
+| Lanjutan | Ledger/teknologi ketertelusuran khusus | Jika masalah kepercayaan dan audit membenarkannya |
 
-- Collect producer and supplier information for defined commercial purposes only.
-- Record source, verifier, timestamp, method and confidence for operational data.
-- Respect consent, correction, retention and deletion duties.
-- Enforce MFA, least privilege, tenant isolation and scoped document access.
-- Keep buyer contracts and identity documents in private storage.
-- Keep political membership, party records and campaign information outside commercial profiles.
-- Separate commercial collections, party funds and campaign funds.
-- Use independent reconciliation and audit; blockchain, if later adopted, is an audit aid—not a guarantee against fraud or bad source data.
-- Use human inspection and laboratory results where necessary; AI suggestions do not replace required certification or inspection.
+Blockchain tidak membuktikan bahwa data awal benar. Kebenaran tetap memerlukan sumber, pemeriksaan, dan pertanggungjawaban.
 
-**Never commit:** tokens, API keys, passwords, private keys, environment files, real producer/member personal data, bank details, passports, unredacted contracts or production database dumps.
+<a id="12-tata-kelola-keamanan-dan-keberlanjutan"></a>
+## 12. Tata kelola, keamanan, dan keberlanjutan
 
-## 14 · Repository map
+- Verifikasi identitas usaha dan pihak yang berwenang.
+- Proses persetujuan dengan prinsip maker-checker.
+- Konflik kepentingan wajib diungkapkan.
+- Audit pembayaran dan rekonsiliasi independen.
+- Perlindungan data pribadi sesuai hukum.
+- Peringkat pemasok menggunakan kriteria komersial yang diumumkan.
+- Mekanisme koreksi data dan sengketa.
+- Pemisahan dana bisnis, partai, dan kampanye.
+- Perlindungan data buyer, kontrak, harga, dan informasi pasokan.
+- Pengukuran lingkungan dan sosial berdasarkan metodologi yang dapat diperiksa.
 
-    pppbisnis/
-    ├── README.md
-    ├── docs/
-    │   ├── README.md
-    │   ├── EXPORT_OPPORTUNITY_ZONING.md
-    │   ├── EXPORT_HULU_HILIR_SOP.md
-    │   ├── MVP_BACKLOG.md
-    │   ├── DATA_DICTIONARY.md
-    │   ├── INTEGRATION_CONTRACT.md
-    │   ├── ROADMAP_16_WEEKS.md
-    │   ├── DOCUMENT_REGISTER_39.md
-    │   └── SOURCE_REVIEW_AND_DECISIONS.md
-    └── references/
-        └── README.md
+### KPI utama
 
-## 15 · Documentation
+**Nilai bersih terverifikasi yang diterima produsen**, dibandingkan dengan baseline yang transparan dan disesuaikan dengan mutu, musim, serta biaya.
 
-Start with the [documentation index](docs/README.md):
+KPI pendukung:
+- Persentase volume dengan bukti mutakhir.
+- Tingkat kepercayaan data EOZ.
+- Konversi RFQ menjadi sampel dan pesanan.
+- Volume kontrak yang benar-benar terpenuhi.
+- Tingkat penolakan dan klaim.
+- Ketepatan waktu pengiriman.
+- Waktu dari buyer membayar sampai produsen menerima pembayaran.
+- Tingkat pembelian ulang.
+- Margin kontribusi setelah biaya langsung.
 
-- [Export Opportunity Zoning](docs/EXPORT_OPPORTUNITY_ZONING.md)
-- [Export operations: hulu ke hilir](docs/EXPORT_HULU_HILIR_SOP.md)
-- [MVP backlog](docs/MVP_BACKLOG.md)
-- [Data dictionary](docs/DATA_DICTIONARY.md)
-- [Integration contract with PPP Digital](docs/INTEGRATION_CONTRACT.md)
-- [16-week roadmap](docs/ROADMAP_16_WEEKS.md)
-- [JE-P3 39-document register](docs/DOCUMENT_REGISTER_39.md)
-- [Source review and product decisions](docs/SOURCE_REVIEW_AND_DECISIONS.md)
+<a id="13-roadmap-implementasi"></a>
+## 13. Roadmap implementasi
 
-## 16 · Product status
+| Tahap | Fokus | Hasil |
+|---|---|---|
+| 1. Discovery | Audit repo, badan hukum, pasar dan data | Peta kondisi awal |
+| 2. Fondasi data | Desa, produsen, koperasi, komoditas, musim | Profil pasokan |
+| 3. EOZ MVP | Skor peluang, bukti, peta dan readiness gap | Zona yang dapat diperiksa |
+| 4. Trade Desk | Buyer, RFQ, penawaran dan sampel | Kecocokan pasokan-permintaan |
+| 5. Export Operations | Lot, mutu, kontrak, compliance, logistik | Transaksi ujung-ke-ujung |
+| 6. Settlement | Pembayaran dan rekonsiliasi | Laporan hak produsen |
+| 7. Replikasi | Perluasan berdasarkan hasil pilot | Ekspansi terkendali |
+
+Target 16 minggu dalam [roadmap](docs/ROADMAP_16_WEEKS.md) adalah rencana awal untuk tim terfokus. Peluncuran hanya dilakukan bila seluruh gerbang legal, komersial, keamanan dan operasional lulus.
+
+<a id="14-indikator-keberhasilan"></a>
+## 14. Indikator keberhasilan
+
+Jangan mengejar jumlah pin di peta atau listing yang tidak memiliki pasokan.
+
+Keberhasilan JE-P3 diukur melalui:
+
+- Profil komoditas yang bukti dan sumbernya jelas.
+- Volume yang tersedia dan benar-benar dapat dipenuhi.
+- Buyer yang terverifikasi dan kebutuhan tertulis.
+- Sampel yang memenuhi spesifikasi.
+- Kontrak yang terealisasi.
+- Pengiriman tepat waktu.
+- Penurunan penolakan produk.
+- Settlement yang akurat dan cepat.
+- Kenaikan nilai bersih produsen.
+- Buyer dan pemasok yang bertransaksi kembali.
+
+<a id="15-dokumentasi-proyek"></a>
+## 15. Dokumentasi proyek
+
+| Dokumen | Isi |
+|---|---|
+| [Dokumentasi utama](docs/README.md) | Indeks dan urutan membaca |
+| [Dokumen 04 — Concept Paper PPP Universe](docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md) | Alasan, visi, arsitektur, regulasi dan roadmap ekosistem |
+| [Export Opportunity Zoning](docs/EXPORT_OPPORTUNITY_ZONING.md) | Metode pemetaan dan penilaian |
+| [SOP ekspor hulu–hilir](docs/EXPORT_HULU_HILIR_SOP.md) | Proses operasional |
+| [Data Dictionary](docs/DATA_DICTIONARY.md) | Entitas dan data utama |
+| [MVP Backlog](docs/MVP_BACKLOG.md) | Pekerjaan prioritas dan kriteria selesai |
+| [Kontrak integrasi](docs/INTEGRATION_CONTRACT.md) | Batas integrasi dengan PPP Digital |
+| [Roadmap 16 minggu](docs/ROADMAP_16_WEEKS.md) | Jadwal dan hasil tiap fase |
+| [Source Review & Decisions](docs/SOURCE_REVIEW_AND_DECISIONS.md) | Keputusan arsitektur dan revisi asumsi lama |
+| [Register 39 dokumen](docs/DOCUMENT_REGISTER_39.md) | Seluruh katalog dokumen strategis JE-P3 |
+
+### Status proyek
 
 | Area | Status |
 |---|---|
-| Strategic concept | Defined |
-| Export Opportunity Zoning | Initial scoring and workflow specification |
-| MVP backlog | Prioritized for discovery |
-| Commodity and buyer datasets | Must be collected and independently validated |
-| Repository implementation | Pending technical audit |
-| Pilot transactions | Not yet evidenced by this specification |
-| Production readiness | Not yet certified |
+| Konsep dan mandat | Sudah didefinisikan |
+| Export Opportunity Zoning | Spesifikasi awal tersedia |
+| SOP hulu–hilir | Draft operasional tersedia |
+| Data dan buyer lapangan | Harus dikumpulkan dan diverifikasi |
+| Implementasi aplikasi | Perlu audit source code |
+| Pilot transaksi | Belum dibuktikan oleh dokumen ini |
+| Kesiapan produksi | Belum disertifikasi |
 
-Targets and projections from prior strategy documents must be labelled as targets or hypotheses until a verifiable source, method, date and owner are recorded.
+Proyeksi dari dokumen lama harus diperlakukan sebagai aspirasi atau hipotesis sampai memiliki sumber, metode, tanggal dan pemeriksa yang dapat dipercaya.
+
+### Cara berkontribusi
+
+1. Baca concept paper, zoning specification dan MVP backlog.
+2. Utamakan validasi data dan kebutuhan pengguna.
+3. Jangan membuat klaim buyer, ekspor, sertifikasi, pendapatan atau dampak tanpa bukti.
+4. Jangan memasukkan token, password, .env, data rekening, paspor atau data pribadi nyata ke Git.
+5. Perubahan alur transaksi, pembayaran dan kepatuhan harus ditinjau pemilik yang berwenang.
+6. Gunakan perubahan kecil, pengujian, dokumentasi dan Pull Request yang dapat ditinjau.
 
 ---
 
 <div align="center">
 
-**JE-P3 · PPP BISNIS**  
-*Find the potential. Prove the supply. Meet real demand. Deliver fairly.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:147F79,55:145A8D,100:082B4A&height=135&section=footer" width="100%" alt="Ornamen penutup JE-P3" />
 
-**Dari Desa untuk Pasar Dunia.**
+**JE-P3 — Jaringan Ekosistem Pengusaha Persatuan Pembangunan**
+
+*Temukan potensi. Buktikan pasokan. Hubungkan pasar. Berbagi nilai dengan adil.*
+
+[pppbisnis.com](https://pppbisnis.com) · [GitHub JE-P3](https://github.com/gunaracorp/pppbisnis) · [PPP Digital](https://pppdigital.id)
 
 </div>
-
-## Documentation & strategic foundation
-
-Start with the [documentation hub](docs/README.md):
-
-- [Document 04 — PPP Universe Concept Paper](docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md)
-- [Export Opportunity Zoning](docs/EXPORT_OPPORTUNITY_ZONING.md)
-- [Export operations SOP — hulu to hilir](docs/EXPORT_HULU_HILIR_SOP.md)
-- [Data dictionary](docs/DATA_DICTIONARY.md)
-- [MVP backlog](docs/MVP_BACKLOG.md)
-- [PPP Digital integration contract](docs/INTEGRATION_CONTRACT.md)
-- [16-week roadmap](docs/ROADMAP_16_WEEKS.md)
-- [Source review and architecture decisions](docs/SOURCE_REVIEW_AND_DECISIONS.md)
-- [JE-P3 39-document register](docs/DOCUMENT_REGISTER_39.md)
-
-The 39-document register preserves the earlier strategic catalogue while identifying the current priority order and superseded architecture assumptions. Numeric aspirations in legacy materials are hypotheses until evidenced.
