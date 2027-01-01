@@ -332,3 +332,19 @@ Targets and projections from prior strategy documents must be labelled as target
 **Dari Desa untuk Pasar Dunia.**
 
 </div>
+
+## Documentation & strategic foundation
+
+Start with the [documentation hub](docs/README.md):
+
+- [Document 04 — PPP Universe Concept Paper](docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md)
+- [Export Opportunity Zoning](docs/EXPORT_OPPORTUNITY_ZONING.md)
+- [Export operations SOP — hulu to hilir](docs/EXPORT_HULU_HILIR_SOP.md)
+- [Data dictionary](docs/DATA_DICTIONARY.md)
+- [MVP backlog](docs/MVP_BACKLOG.md)
+- [PPP Digital integration contract](docs/INTEGRATION_CONTRACT.md)
+- [16-week roadmap](docs/ROADMAP_16_WEEKS.md)
+- [Source review and architecture decisions](docs/SOURCE_REVIEW_AND_DECISIONS.md)
+- [JE-P3 39-document register](docs/DOCUMENT_REGISTER_39.md)
+
+The 39-document register preserves the earlier strategic catalogue while identifying the current priority order and superseded architecture assumptions. Numeric aspirations in legacy materials are hypotheses until evidenced.
